@@ -8,4 +8,5 @@
 * Contributors - uffefl
 * Testing - sal_vager
 * AppVeyor Cfg, DevOps, Continuation - DanGSun
+
 Thanks to the authors of MechJeb for providing their source to learn from.
