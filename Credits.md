@@ -1,3 +1,4 @@
+* Current contributor - Sidrus
 * Telemachus and Server Plugins - Rich
 * Houston - tcannonfodder
 * Graphs - alexmun
@@ -7,6 +8,6 @@
 * Map Data - Kerbal Maps
 * Contributors - uffefl
 * Testing - sal_vager
-* AppVeyor Cfg, DevOps, Continuation - DanGSun
+* AppVeyor Cfg, DevOps - dsolmann (a.k.a. DanGSun)
 
 Thanks to the authors of MechJeb for providing their source to learn from.
