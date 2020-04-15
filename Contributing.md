@@ -49,4 +49,4 @@ This repository has a [code of conduct](Code-of-Conduct.md), This repository has
 
 ### Attribution
 
-This contribution guide was adapted from [PurpleBooth's template]https://gist.github.com/PurpleBooth/b24679402957c63ec426
+This contribution guide was adapted from [PurpleBooth's template](https://gist.github.com/PurpleBooth/b24679402957c63ec426)
