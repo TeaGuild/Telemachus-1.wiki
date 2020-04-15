@@ -41,7 +41,7 @@ Telemachus aims to provide:
 * a modern developer experience based around [clean code](https://gist.github.com/wojteklu/73c6914cc446146b8b533c0988cf8d29) principles and architectures
 
 ## Does the PR follow the contributor covenant
-This repository has a [code of conduct](Code-of-Conduct.md), This repository has a code of conduct, we will remove things that do not respect it.
+This repository has a [code of conduct](Code-of-Conduct), This repository has a code of conduct, we will remove things that do not respect it.
 
 # Attribution
 This contribution guide was adapted from [PurpleBooth's template](https://gist.github.com/PurpleBooth/b24679402957c63ec426)
