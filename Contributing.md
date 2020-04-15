@@ -31,7 +31,7 @@ Tells us the problem that you have found and the pull request shows us the actio
 ## Is PR of good quality
 * There are no spelling mistakes
 * It reads well
-* For english language contributions: Has a good score on [Grammarly](https://www.grammarly.com) or [Hemingway App](http://www.hemingwayapp.com/)
+* For english language contributions: Has a 'Good' score on [Hemingway](http://www.hemingwayapp.com/)
 
 ## Does the contribution move Telemachus closer to our vision
 Telemachus aims to provide:
