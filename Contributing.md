@@ -45,7 +45,7 @@ The aim of this repository is to provide:
 
 ### Does it follow the contributor covenant
 
-This repository has a [code of conduct](CodeOfConduct.md), This repository has a code of conduct, I will remove things that do not respect it.
+This repository has a [code of conduct](Code-of-Conduct.md), This repository has a code of conduct, I will remove things that do not respect it.
 
 ### Attribution
 
