@@ -12,7 +12,7 @@ Feel free to drop join the [Discord channel](https://discord.gg/nkbauw7) to get 
 Thank you for creating a new issue!  These are just as important to us as the pull requests because they provide a critical connection between the developers and the community.
 
 # Pull Requests
-Pull requests are a great way to get your ideas into this repository.  When deciding if we merge in a pull request we look at the following things:
+Pull requests are a great way to get your ideas into this repository.  When deciding if we merge in a pull request, we look at the following things:
 
 ## Does it state intent
 You should be clear which problem you're trying to solve with your contribution.
@@ -31,14 +31,14 @@ Tells us the problem that you have found and the pull request shows us the actio
 ## Is PR of good quality
 * There are no spelling mistakes
 * It reads well
-* For english language contributions: Has a good score on [Grammarly](grammarly.com) or [Hemingway App](http://www.hemingwayapp.com/)
+* For english language contributions: Has a good score on [Grammarly](https://www.grammarly.com) or [Hemingway App](http://www.hemingwayapp.com/)
 
 ## Does the contribution move Telemachus closer to our vision
 Telemachus aims to provide:
 
-* a highly-peformant, streaming data web API for Kerbal Space Program
-* a modern, javascript-based web user interface for displaying data from the API
-* a modern developer experience based around [clean code](https://gist.github.com/wojteklu/73c6914cc446146b8b533c0988cf8d29) principles and architectures
+* a fast, web-based API plugin for Kerbal Space Program
+* a JavaScript, web user interface for displaying data from the API
+* a developer experience based around [clean code](https://gist.github.com/wojteklu/73c6914cc446146b8b533c0988cf8d29) principles and clean architectures
 
 ## Does the PR follow the contributor covenant
 This repository has a [code of conduct](Code-of-Conduct), This repository has a code of conduct, we will remove things that do not respect it.
