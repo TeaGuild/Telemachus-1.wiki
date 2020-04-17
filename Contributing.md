@@ -37,7 +37,7 @@ Tells us the problem that you have found and the pull request shows us the actio
 Telemachus aims to provide:
 
 * a fast, web-based API plugin for Kerbal Space Program
-* a JavaScript, web user interface for displaying data from the API
+* the ability to integrate with other mods using a standardized data path
 * a developer experience based around [clean code](https://gist.github.com/wojteklu/73c6914cc446146b8b533c0988cf8d29) principles and clean architectures
 
 ## Does the PR follow the contributor covenant
